@@ -17,15 +17,18 @@ The TUI is implemented from scratch without relying on UI frameworks or librarie
 *The key binds and page index at the bottom re-arrange based on the terminal width.*
 
 <img src="https://raw.githubusercontent.com/lin0m/repository_assets/main/lino_dev_tools/terminal_ui_resize_demo_2.gif"
-alt="Terminal UI resizing demo 2 gif" width="75%">
+alt="Terminal UI resizing demo 2 gif" width="50%">
+
 *The visible content and number of pages adjusts based on the terminal height.*
 
 <img src="https://raw.githubusercontent.com/lin0m/repository_assets/main/lino_dev_tools/terminal_ui_resize_demo_3.gif"
-alt="Terminal UI resizing demo 3 gif" width="75%">
+alt="Terminal UI resizing demo 3 gif" width="50%">
+
 *When the terminal is too short, a warning is displayed and keyboard inputs are ignored to avoid unintentional commands.*
 
 <img src="https://raw.githubusercontent.com/lin0m/repository_assets/main/lino_dev_tools/terminal_ui_validation_demo.gif"
-alt="Terminal UI validation demo gif" width="75%">
+alt="Terminal UI validation demo gif" width="50%">
+
 *Custom validation functions and in-line error messages are supported.*
 
 ## Installation
