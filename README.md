@@ -13,23 +13,30 @@ The modules provided in this package can improve your already-built Python proje
 ## Terminal UI Demo
 The TUI is implemented from scratch without relying on UI frameworks or libraries such as Tkinter, textual, or curses. Rendering, layout, pagination, and keyboard input is all implemented manually.
 
+
+
 ![Terminal UI resizing demo 1 gif](https://raw.githubusercontent.com/lin0m/repository_assets/main/lino_dev_tools/terminal_ui_resize_demo_1.gif)
 *The key binds and page index at the bottom re-arrange based on the terminal width.*
 
-<img src="https://raw.githubusercontent.com/lin0m/repository_assets/main/lino_dev_tools/terminal_ui_resize_demo_2.gif"
-alt="Terminal UI resizing demo 2 gif" width="50%">
 
+
+<img src="https://raw.githubusercontent.com/lin0m/repository_assets/main/lino_dev_tools/terminal_ui_resize_demo_2.gif"
+alt="Terminal UI resizing demo 2 gif" width="60%"><br>
 *The visible content and number of pages adjusts based on the terminal height.*
 
-<img src="https://raw.githubusercontent.com/lin0m/repository_assets/main/lino_dev_tools/terminal_ui_resize_demo_3.gif"
-alt="Terminal UI resizing demo 3 gif" width="50%">
 
+
+<img src="https://raw.githubusercontent.com/lin0m/repository_assets/main/lino_dev_tools/terminal_ui_resize_demo_3.gif"
+alt="Terminal UI resizing demo 3 gif" width="60%"><br>
 *When the terminal is too short, a warning is displayed and keyboard inputs are ignored to avoid unintentional commands.*
 
-<img src="https://raw.githubusercontent.com/lin0m/repository_assets/main/lino_dev_tools/terminal_ui_validation_demo.gif"
-alt="Terminal UI validation demo gif" width="50%">
 
+
+<img src="https://raw.githubusercontent.com/lin0m/repository_assets/main/lino_dev_tools/terminal_ui_validation_demo.gif"
+alt="Terminal UI validation demo gif" width="60%"><br>
 *Custom validation functions and in-line error messages are supported.*
+
+
 
 ## Installation
 
