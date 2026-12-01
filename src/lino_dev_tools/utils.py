@@ -35,15 +35,6 @@ except ImportError as e:
         "which are only available on Unix-based operating systems."
     ) from e
 
-# import third-party modules
-try:
-    import readchar
-except ImportError as e:
-    raise ImportError(
-        "lino_dev_tools.utils requires the readchar module. Install " \
-        "it with: pip install readchar."
-    ) from e
-
 # public API (excludes internal helpers and classes)
 __all__ = [
     "print_and_wait",
@@ -53,8 +44,13 @@ __all__ = [
     "select_folder_using_tui",
 ]
 
-# global variable
+# global variables
 terminal_resized = False
+KEY_ENTER = ('\r', '\n')
+KEY_UP = '\x1b[A'
+KEY_DOWN = '\x1b[B'
+KEY_RIGHT = '\x1b[C'
+KEY_LEFT = '\x1b[D'
 
 def print_and_wait(*objects:            Any, 
                    sep:                 str             = ' ',
@@ -185,7 +181,7 @@ def select_option(options:              list[Any],
                     terminal_ui.render()
                     continue
                 # enter
-                if key == readchar.key.ENTER:
+                if key in KEY_ENTER:
                     selected_option = options[terminal_ui.current_selection]
                     if validation_function:
                         error_message = validation_function(selected_option)
@@ -319,7 +315,7 @@ def select_options(options:             list[Any],
                     terminal_ui.render()
                     continue
                 # enter
-                if key == readchar.key.ENTER:
+                if key in KEY_ENTER:
                     selected_indices = [index for index,checkbox in enumerate(terminal_ui.checkboxes)
                                         if checkbox == 'x']
                     selected_options = [terminal_ui.options[index] for index in selected_indices]
@@ -532,7 +528,7 @@ def select_folder_using_tui(starting_dir:           str                     =   
                 if terminal_ui.process_key(key):
                     continue
                 # enter
-                if key == readchar.key.ENTER:
+                if key in KEY_ENTER:
                     # ignore key if there are no folders
                     if not terminal_ui.options:
                         continue
@@ -681,10 +677,14 @@ def _read_key(file_descriptor: int) -> str:
 
     # read first byte
     key = os.read(file_descriptor, 1)
+    if not key:
+        return ''
+    
     # check if the first byte is an escape character
     if key == b'\x1b':
         while select.select([file_descriptor], [], [], 0.01)[0]:
             key += os.read(file_descriptor, 1)  # keep reading available bytes
+
     return key.decode()                         # decode bytes into a string
 
 def _demo_validation_function(num: int) -> bool:
@@ -1402,7 +1402,7 @@ class _TerminalUI:
             return False
         
         # up
-        if key == readchar.key.UP:
+        if key == KEY_UP:
             option_count = len(self.options)
             self.current_selection = (self.current_selection-1) % option_count
             if self.current_selection not in self.pages[self.current_page_index].body.list_index_range:
@@ -1411,7 +1411,7 @@ class _TerminalUI:
             return True
 
         # down
-        elif key == readchar.key.DOWN:
+        elif key == KEY_DOWN:
             option_count = len(self.options)
             self.current_selection = (self.current_selection+1) % option_count
             if self.current_selection not in self.pages[self.current_page_index].body.list_index_range:
@@ -1420,7 +1420,7 @@ class _TerminalUI:
             return True
 
         # left
-        elif key == readchar.key.LEFT:
+        elif key == KEY_LEFT:
             # find page index (relative) for current selection
             for row in self.pages[self.current_page_index].body.rows:
                 if row.list_index == self.current_selection:
@@ -1437,7 +1437,7 @@ class _TerminalUI:
             return True
 
         # right
-        elif key == readchar.key.RIGHT:
+        elif key == KEY_RIGHT:
             # find page index (relative) for current selection
             for row in self.pages[self.current_page_index].body.rows:
                 if row.list_index == self.current_selection:
