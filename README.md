@@ -10,12 +10,12 @@ This package is a collection of Python developer tools for common programming ta
 
 The tools provided in this package are intended to complement existing Python projects by simplifying common tasks and improving user interaction. They are particularly useful for:
 
-(-) Small scripts and utilities
-(-) One-time and temporary scripts
-(-) Automation scripts
-(-) Command-line applications
-(-) Scientific and research programs
-(-) Prototyping and experimentation
+* Small scripts and utilities
+* One-time and temporary scripts
+* Automation scripts
+* Command-line applications
+* Scientific and research programs
+* Prototyping and experimentation
 
 Not sure if these tools are right for you? Simply download the package and run any of the individual modules to explore their functionality. Each module includes a built-in demo that can be executed directly, without you having to do any work implementing the tools into your project.
 
