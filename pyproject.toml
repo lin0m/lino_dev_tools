@@ -6,7 +6,8 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "lino-dev-tools"
 version = "0.1.0"
-description = "My personal python package with the tools I like to use when programming."
+description = "A collection of Python developer tools for common programming tasks. \
+Ideal for small scripts, utilities, and command-line tools and applications."
 readme = "README.md"
 requires-python = ">=3.13"
 keywords = ["lino", 
@@ -24,7 +25,8 @@ license = "MIT"
 
 classifiers = [
     "Programming Language :: Python :: 3",
-    "Operating System :: MacOS :: MacOS X"
+    "Operating System :: MacOS :: MacOS X",
+    "Operating System :: POSIX"
 ]
 
 

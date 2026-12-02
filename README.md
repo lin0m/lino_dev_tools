@@ -1,6 +1,6 @@
 ## About This Package
 
-This package is a collection of developer tools used for programming in Python. The tools are classified into three categories:
+This package is a collection of Python developer tools for common programming tasks. Ideal for small scripts, utilities, and command-line tools and applications. The tools are classified into three categories:
 
 | Module | Description |
 | ---- | --- |
@@ -8,7 +8,16 @@ This package is a collection of developer tools used for programming in Python. 
 | logs | Logging capabilities |
 | utils | Functions that use a powerful terminal-based user interface (TUI) for interacting with the user |
 
-The modules provided in this package can improve your already-built Python projects and make them easier to use. With time, you'll grow so accustomed to using this package that you'll always import it at the top of your scripts. If you're unsure, just download and run! The modules have built-in demo scripts that run when you simply run the modules.
+The tools provided in this package are intended to complement existing Python projects by simplifying common tasks and improving user interaction. They are particularly useful for:
+
+(*) Small scripts and utilities
+(*) One-time and temporary scripts
+(*) Automation scripts
+(*) Command-line applications
+(*) Scientific and research programs
+(*) Prototyping and experimentation
+
+Not sure if these tools are right for you? Simply download the package and run any of the individual modules to explore their functionality. Each module includes a built-in demo that can be executed directly, without you having to do any work implementing the tools into your project.
 
 ## Terminal UI Demo
 The TUI is implemented from scratch without relying on UI frameworks or libraries such as Tkinter, textual, or curses. Rendering, layout, pagination, and keyboard input is all implemented manually.
@@ -43,9 +52,9 @@ alt="Terminal UI validation demo gif" width="60%"><br>
 ### Requirements:
 
 - Python 3.13 or newer
-- macOS
+- MacOS or Unix-like operating system
 
-No third-party dependencies are required. Relies exclusively on the Python standard library.
+No third-party dependencies are required. Relies exclusively on the Python standard library. MacOS is the primary development and testing platform but any Unix-like operating system may be compatible but is not offically supported or tested.
 
 Install the package directly from GitHub using pip:
 
