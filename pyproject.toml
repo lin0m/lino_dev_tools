@@ -20,10 +20,6 @@ authors = [
     { name = "Lino Mercado-Esquivias" }
 ]
 
-dependencies = [
-    "readchar>=4.0.0"
-]
-
 license = "MIT"
 
 classifiers = [

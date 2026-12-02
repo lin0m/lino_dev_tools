@@ -45,11 +45,7 @@ alt="Terminal UI validation demo gif" width="60%"><br>
 - Python 3.13 or newer
 - macOS
 
-### Dependencies:
-
-- readchar >= 4.0.0
-
-All required dependencies are automatically installed by pip.
+No third-party dependencies are required. Relies exclusively on the Python standard library.
 
 Install the package directly from GitHub using pip:
 
